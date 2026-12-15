@@ -18,6 +18,6 @@ let package = Package(
                                .product(name: "PassyCore",
                                         package: "PassyCorePackage")]),
         .binaryTarget(name: "PassyTKE",
-                      url: "https://github.com/PassySRL/PassyTKEPackage/releases/download/0.1.10/PassyTKE-0.1.10.xcframework.zip", checksum: "622e1c2c9e004db93753643af853d9180f767edb0094381ad5db93c94a3f5231")
+                      url: "https://github.com/PassySRL/PassyTKEPackage/releases/download/0.1.12/PassyTKE-0.1.12.xcframework.zip", checksum: "6613ec6ab11d867895d8a6d37efa4fc548b358bfe74dd25dd79718dbb761dde5")
     ]
 )
