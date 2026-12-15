@@ -10,7 +10,7 @@ let package = Package(
                  targets: ["PassyTKEDependencies"])
     ],
     dependencies: [
-        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.56")
+        .package(url: "https://github.com/PassySRL/PassyCorePackage.git", exact: "1.0.57")
     ],
     targets: [
         .target(name: "PassyTKEDependencies",
@@ -18,6 +18,6 @@ let package = Package(
                                .product(name: "PassyCore",
                                         package: "PassyCorePackage")]),
         .binaryTarget(name: "PassyTKE",
-                      url: "https://github.com/PassySRL/PassyTKEPackage/releases/download/0.1.12/PassyTKE-0.1.12.xcframework.zip", checksum: "6613ec6ab11d867895d8a6d37efa4fc548b358bfe74dd25dd79718dbb761dde5")
+                      url: "https://github.com/PassySRL/PassyTKEPackage/releases/download/0.1.13/PassyTKE-0.1.13.xcframework.zip", checksum: "242c3dfa5f25e5969b43d648ac133cc89f2a7103ad665be83bce6d2abf0e2a50")
     ]
 )

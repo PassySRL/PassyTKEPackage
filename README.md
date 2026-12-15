@@ -21,5 +21,5 @@ See the [integration guide](Documentation/Integration.md) for setup and an eleva
 ## Release details
 
 - Package URL `https://github.com/PassySRL/PassyTKEPackage.git`
-- SwiftPM version [0.1.12](https://github.com/PassySRL/PassyTKEPackage/releases/tag/0.1.12)
-- Requires [PassyCorePackage 1.0.56](https://github.com/PassySRL/PassyCorePackage/releases/tag/1.0.56) exactly
+- SwiftPM version [0.1.13](https://github.com/PassySRL/PassyTKEPackage/releases/tag/0.1.13)
+- Requires [PassyCorePackage 1.0.57](https://github.com/PassySRL/PassyCorePackage/releases/tag/1.0.57) exactly
